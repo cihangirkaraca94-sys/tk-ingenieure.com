@@ -1,0 +1,35 @@
+:root{
+  --bg:#0b0f1a;
+  --card:#111727;
+  --text:#e9eef9;
+  --muted:#a9b6d3;
+  --brand:#4ea1ff;
+  --brand-2:#9bd27d;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,'Helvetica Neue',Arial}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.site-header{position:sticky;top:0;background:rgba(11,15,26,.8);backdrop-filter:saturate(120%) blur(8px);border-bottom:1px solid #1b2439;z-index:100}
+.header-inner{display:flex;align-items:center;gap:16px}
+.brand{font-weight:700;font-size:20px;padding:12px 8px;border-radius:12px;background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+.nav a{padding:10px 12px;border-radius:10px}
+.nav a:hover{background:#0f1627}
+.nav-toggle{display:none;margin-left:auto;background:#1a2340;border:1px solid #283453;color:var(--text);padding:10px 12px;border-radius:10px}
+.site-footer{border-top:1px solid #1b2439;margin-top:40px}
+.hero{padding:40px 0}
+.lead{font-size:20px;color:var(--muted)}
+.btn{display:inline-block;background:var(--brand);color:#08111f;font-weight:700;padding:12px 16px;border-radius:12px;border:0}
+.btn:hover{filter:brightness(1.1);text-decoration:none}
+.btn-outline{background:transparent;border:1px solid var(--brand);color:var(--text)}
+.cards{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;padding:0}
+.card{background:var(--card);padding:18px;border:1px solid #1b2439;border-radius:16px}
+.mono{font-family:ui-monospace,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace}
+@media (max-width:800px){
+  .nav{display:none}
+  .nav.open{display:flex;flex-direction:column;gap:0}
+  .nav a{padding:14px 12px;border-bottom:1px solid #1b2439}
+  .nav-toggle{display:inline-block}
+}
